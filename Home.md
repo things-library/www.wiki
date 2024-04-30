@@ -4,3 +4,4 @@ Item types define which attributes can be used to describe the 'thing' where att
 
 Additionally, every 'thing' can have linked attachments, which are other 'things' with their own item type and key-value attributes. For example, a car could have each maintenance event as an attachment that explains when the maintenance was done, what was done, how much it cost, the odometer reading, a photo of the receipt and other general notes.
 
+[Schema Definition Details](./Schema-Definition)

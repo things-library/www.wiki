@@ -42,14 +42,14 @@ Item types and Attributes can be flagged as being 'system' managed.  System mana
 ### Example Thing Json:
 ```json
 {
-    "key": "unique_key",
+    "key": "unique-key",
     "name": "Example Movie (2024)",
     "type": "movie",
     "attributes": {
-        "release_date": "2024-02-21",
-        "release_year": "2024",
+        "release-date": "2024-02-21",
+        "release-year": "2024",
         "studio": "BigPac Entertainment",
-        "content_rating": "PG-13",
+        "content-rating": "PG-13",
         "duration": "01:53:29.4710000",
         "genre": [
           "Science Fiction",
